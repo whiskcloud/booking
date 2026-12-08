@@ -47,7 +47,7 @@ so emails and calendar links use it.
 **Copy this one**
 
 ```
-Clone https://github.com/Whisk-Hosting/booking and deploy it to my Whisk account as an app
+Clone https://github.com/whiskcloud/booking and deploy it to my Whisk account as an app
 called "booking". Then change the sample business to mine: <name, services with length and
 price, who does them and their hours>.
 ```
@@ -55,7 +55,7 @@ price, who does them and their hours>.
 **Build your own**
 
 ```
-Use https://github.com/Whisk-Hosting/booking as the reference for a booking app on Whisk. Keep
+Use https://github.com/whiskcloud/booking as the reference for a booking app on Whisk. Keep
 its structure, planner and tests. Ours is different like this: <for example, we hire out three
 meeting rooms by the hour, the customer pays a deposit, and bookings need our approval>.
 ```
